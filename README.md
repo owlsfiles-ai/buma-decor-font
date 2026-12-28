@@ -1,5 +1,12 @@
 # بومة مزخرف / صحراء مزخرف — Buma Decor & Sahra Decor
 
+<!-- downloads:start -->
+## ⬇️ التحميل | Download
+
+- [⬇️ `buma-decor-font-v1.0.0.zip`](https://github.com/owlsfiles-ai/buma-decor-font/releases/download/v1.0.0/buma-decor-font-v1.0.0.zip)
+- [صفحة الإصدارات | Releases](https://github.com/owlsfiles-ai/buma-decor-font/releases)
+<!-- downloads:end -->
+
 بديل حر وظيفيًا للخط المزخرف: عادي ومفرّغ ومعبّأ، بإصدارين مختلفين ظاهرًا.
 
 **الأنماط:** Regular (عادي) · Hollow (مفرّغ: إطار داخلي) · Filled (معبّأ: مصمت مع إغلاق العيون الصغيرة)
